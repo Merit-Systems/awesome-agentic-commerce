@@ -152,6 +152,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Compliance-Aware Agentic Payments on Stablecoin Rails](https://arxiv.org/abs/2605.00071) - Research paper on policy and compliance guardrails for x402-style stablecoin payment authorization.
 
 ### Benchmarks & Analysis
+- [What AI Agents Buy Online: Evidence from Retail Orders and Crypto Payments](https://doi.org/10.5281/zenodo.24624920) — Distinguishes retail orders following AI referral links from 33 USDC payments linked to search and data purchases in ten selected research runs. Russian full text; English abstract on p. 27.
 - [Dev.to – x402 vs Traditional Payments (Micropayments)](https://dev.to/pathak_prakarsh/x402-finally-payments-built-for-the-internet-not-bolted-onto-it-1058)
 
 ### Videos
