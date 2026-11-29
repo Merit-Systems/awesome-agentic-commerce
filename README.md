@@ -39,6 +39,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Strale](https://strale.dev) - Business data & compliance APIs for AI agents. 250+ quality-scored capabilities (company data, VAT validation, sanctions screening, KYB) across 27 countries with x402 payment support. [MCP server](https://www.npmjs.com/package/strale-mcp) available.
 - [Hedera and the x402 Payment Standard](https://hedera.com/blog/hedera-and-the-x402-payment-standard/) - Hedera ecosystem overview of x402-style programmable payments for applications and AI agents.
 - [CardZero](https://cardzero.ai) - Smart-contract wallet (ERC-4337) for AI agents on Base mainnet, USDC. Buyer-side x402 support via `POST /v1/x402/pay`. Owner-controlled spending rules (per-tx limit, daily cap, whitelist, freeze) enforced on-chain. Also runs first known production deployment of ERC-8004 + ERC-8183.
+- [Kopachelli x402 API Fleet](https://x402-catalog.kopachelli.workers.dev/v1/catalog) - 487 pay-per-call data APIs (1,391 endpoints) for AI agents: government open-data portals, scientific APIs (PubMed, Crossref, ChEMBL, UniProt, NASA, NOAA), finance, weather, geocoding. $0.005–$0.05 USDC on Base/Polygon/Arbitrum/World via the CDP facilitator; Bazaar discovery extensions on every 402; premium async deep-research tiers ($25/$50). ([Catalog](https://x402-catalog.kopachelli.workers.dev/v1/catalog)) ([Playbook](https://github.com/Kopachelli/x402-playbook))
 
 ### Facilitators & Networks
 - [Coinbase Hosted Facilitator (Base)](https://docs.cdp.coinbase.com/x402#offload-your-infra)
@@ -52,6 +53,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 
 
 ### Open Source & SDKs
+- [x402-mcp (Kopachelli)](https://github.com/Kopachelli/x402-mcp) - MCP server exposing the Kopachelli x402 API fleet as agent tools: 140-tool curated surface plus catalog/router for 1,391 endpoints. Agents sign payments locally from their own wallet (`X402_PRIVATE_KEY`); USDC settlement on Base/Polygon/Arbitrum/World. `npx -y @kopachelli/x402-mcp`. ([npm](https://www.npmjs.com/package/@kopachelli/x402-mcp)) ([Glama](https://glama.ai/mcp/servers/Kopachelli/x402-mcp))
 - [AgentCash Router](https://github.com/merit-systems/agentcash-router) - x402 + mpp + discover SDK.
 - [x402 Foundation reference SDKs](https://github.com/x402-foundation/x402)
 - [coinbase/x402 development fork (GitHub)](https://github.com/coinbase/x402)
