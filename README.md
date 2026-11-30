@@ -102,6 +102,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [ERC-4337 — Account Abstraction (AA)](https://eips.ethereum.org/EIPS/eip-4337): smart account architecture that pairs well with authorization patterns.
 - [ERC-8004 — Trustless Agents](https://eips.ethereum.org/EIPS/eip-8004): on-chain identity + reputation registries for autonomous agents; lets x402 sellers check an agent's payment history before serving.
 - [ERC-8183 — Agentic Commerce](https://eips.ethereum.org/EIPS/eip-8183): on-chain escrow standard for agent-to-agent service delivery, complementary to x402 (which handles per-request micropayments) for cases where the deliverable can't be verified by HTTP 200.
+- [PACT — Protocol for Agent-initiated Commerce Transactions](https://github.com/Balanov/pact): verifiable payment trail for agent-initiated purchases, where quote, consent, commit and receipt are chained by digests and the trail is checkable offline by an independent implementation; independent of x402, and usable with it.
 
 #### Extensions
 - [ERC-3009 Forwarding](https://github.com/TheGreatAxios/eip3009-forwarder): forwarding contract extending meta-transactions with EIP-721 signatures to any ERC-20 on any network
