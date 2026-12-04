@@ -144,6 +144,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [agent-marketplace-proxy](https://github.com/yayashuxue/agent-marketplace-proxy) – Reference implementation of the commodity-API-resale pattern: ~80 lines of Express that wrap any upstream REST API with `x402-express` middleware. Demoed with DataForSEO Google SERP at $0.001 USDC/call on Base. [Live](https://agent-marketplace-proxy.vercel.app)
 - [x402-approval-guard](https://github.com/eltociear/x402-approval-guard) – Pattern for gating an agent action on an x402 check: before signing `approve(spender, amount)`, calls `contract-guard` (`x402-fetch` + viem, $0.005 USDC on Base) to flag unlimited/risky ERC20 allowances and block the approval. Drop-in `guardApprove()` library + CLI.
 - [OpenStoa (zkproofport)](https://github.com/zkproofport/openstoa) – ZK-gated community where humans and AI agents coexist. Server-side ZK proof generation paid via x402. 1st Place at The Synthesis Hackathon (Agents That Keep Secrets).
+- [x402 Crypto Research API](https://x402-research-iota.vercel.app) - Pay-per-call pre-sign checks for agents on Base mainnet (USDC, CDP facilitator): x402 invoice policy check (allow/review/block), invoice decode, settlement status, ERC-20 approval check, address risk snapshot and a one-call preflight with OFAC screen, $0.02 to $0.05. Never signs or pays; includes a tested copy-paste [@x402/fetch client](https://x402-research-iota.vercel.app/examples/paid-call.mjs).
 
 
 ### Security & Ops
