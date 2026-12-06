@@ -146,6 +146,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [OpenStoa (zkproofport)](https://github.com/zkproofport/openstoa) – ZK-gated community where humans and AI agents coexist. Server-side ZK proof generation paid via x402. 1st Place at The Synthesis Hackathon (Agents That Keep Secrets).
 - [cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) - Open-source Cloudflare Workers Streamable HTTP MCP server with x402 v2 Base USDC micropayments (6 developer tools: CI log compression, repo security triage, web-to-Markdown, LLM cost router, market edge feed, and x402 compliance audit). ([Live](https://cf-x402-mcp.yan8925298.workers.dev/.well-known/x402))
 - [CoinGecko Long-Tail Agent](https://github.com/xgbtxy/coingecko-longtail-agent) - Open-source Solana long-tail token due-diligence, 3-tier Jupiter exit-liquidity simulation, and comparison MCP server powered by CoinGecko API with Solana USDC x402 v2 settlement. ([Live](https://coingecko-longtail-agent.yan8925298.workers.dev/.well-known/x402))
+- [Base Stock Sentinel MCP](https://github.com/xgbtxy/base-stock-sentinel-mcp) - Open-source Cloudflare Workers Streamable HTTP MCP server and x402 v2 Base USDC API for ~100 Base B20 tokenized stocks: corporate-action multiplier drift, cross-pool DEX spread, slippage curves, and optimal multi-pool execution/TWAP plans. ([Live](https://base-stock-sentinel-mcp.yan8925298.workers.dev/.well-known/x402))
 
 
 ### Security & Ops
