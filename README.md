@@ -150,6 +150,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [x402 Whitepaper – Security Section](https://www.x402.org/x402-whitepaper.pdf)
 - [x402 FAQ – Security](https://docs.cdp.coinbase.com/x402/support/faq#security)
 - [Compliance-Aware Agentic Payments on Stablecoin Rails](https://arxiv.org/abs/2605.00071) - Research paper on policy and compliance guardrails for x402-style stablecoin payment authorization.
+- [witnessd](https://witnessd.vip) - Neutral third-party witness for agent commerce: $0.02 USDC via x402 on Base to independently fetch, hash, timestamp, sign and archive any public URL or API response (a seller's price or terms page before you pay, a data feed before you act on it). Hourly Merkle roots anchored on Base; certificates free to verify by anyone, offline; archived body retrievable by any payer for disputes. MCP server, Agent Skill and Claude Code plugin; open receipt format ([web-evidence-receipt](https://github.com/jschunter/web-evidence-receipt)).
 
 ### Benchmarks & Analysis
 - [Dev.to – x402 vs Traditional Payments (Micropayments)](https://dev.to/pathak_prakarsh/x402-finally-payments-built-for-the-internet-not-bolted-onto-it-1058)
