@@ -28,6 +28,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Cloudflare Announcement of the x402 Foundation](https://blog.cloudflare.com/x402/)
 
 ### Ecosystem
+- [Andreax API Services](https://pagos.andreax.dev/tienda) - 49 keyless pay-per-call AI services for agents over x402 (USDC on Base): verified answers with cited sources, FX & FX-breakeven, research-with-sources, OCR, structured JSON extraction, CSV analytics, and code-gen. Self-hosted facilitator + PayAI (no CDP, no API keys), MCP server, signed A2A Agent Card, OpenAPI, llms.txt and x402 manifest. From $0.001.
 - [x402Scan](https://x402scan.com/) - Analytics and overview of the x402 ecosystem.
 - [AgentZone](https://agentzone.fun/) - Unified explorer for trustless AI agents, combining ERC-8004 identity, x402 payment history, reputation signals, and live service status across Base and Arbitrum.
 - [AgentStatus](https://github.com/EvanRMora/agentstatus) - Heartbeat and cron monitoring API for AI agents with x402 micropayments, MCP tools, and multi-channel alerts.
