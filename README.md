@@ -128,6 +128,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [x402charity](https://x402charity.com) — Open-source micro-donation server. Triggers USDC charity donations on every HTTP event via x402. Express/Next.js middleware, CLI, Vercel-ready. ([GitHub](https://github.com/allscale-io/x402charity)) ([npm](https://www.npmjs.com/package/x402charity))
 
 ### Example Apps
+- [ProofMarket + QuantGap Signals](https://github.com/adamgraymon/proofmarket) - Zero-dependency MIT agentic commerce storefront combining x402 USDC micropayments on Base Mainnet (with ERC-8021 Builder Codes), ERC-8183 non-custodial escrow, and deterministic U.S. EIA / SEC Form 4 MCP telemetry ([quantgap-signals](https://github.com/adamgraymon/quantgap-signals)).
 - [QuickNode Video Paywall Demo](https://www.quicknode.com/sample-app-library/coinbase-x402)
 - [Hyperbolic x402 Chat API (LLM Pay-per-Request)](https://github.com/HyperbolicLabs/hyperbolic-x402)
 - [CoinMarketCap x402 API](https://coinmarketcap.com/api/documentation/ai-agent-hub/skills/cmc-x402) - Pay-per-request crypto market data and MCP access over x402 with USDC settlement on Base.
@@ -147,6 +148,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 
 
 ### Security & Ops
+- [TrustGate / VERITAS-8183](https://github.com/adamgraymon/Own_adam) - Open-source (MIT) remote MCP/A2A security auditor, OS-subprocess detonation sandbox, and Base Mainnet ERC-8183 USDC escrow with verified Sourcify contract and reproducible Red Team 90 / Chameleon Honeypot benchmarks.
 - [x402 Whitepaper – Security Section](https://www.x402.org/x402-whitepaper.pdf)
 - [x402 FAQ – Security](https://docs.cdp.coinbase.com/x402/support/faq#security)
 - [Compliance-Aware Agentic Payments on Stablecoin Rails](https://arxiv.org/abs/2605.00071) - Research paper on policy and compliance guardrails for x402-style stablecoin payment authorization.
