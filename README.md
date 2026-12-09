@@ -49,6 +49,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [thirdweb Facilitator & Supported Networks](https://portal.thirdweb.com/payments/x402/facilitator)
 - [Corbits Faremeter Facilitators & Supported Networks](https://docs.corbits.dev/about-corbits/networks)
 - [OpenZeppelin Relayer x402 Facilitator](https://docs.openzeppelin.com/relayer/guides/stellar-x402-facilitator-guide) - Stellar x402 facilitator plugin for payment verification and settlement via OpenZeppelin Relayer.
+- [OLEG x402 Verification & Security Suite](https://x402.fored.id) - 220 live pay-per-call Base USDC (`eip155:8453`, `$0.001–$0.10`) security, DNS/TLS, smart-contract, DevSecOps, and x402 conformance APIs with Coinbase CDP Bazaar discovery, A2A agent card, and a 435-tool remote MCP server (`https://x402.fored.id/mcp`).
 
 
 ### Open Source & SDKs
@@ -149,6 +150,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 ### Security & Ops
 - [x402 Whitepaper – Security Section](https://www.x402.org/x402-whitepaper.pdf)
 - [x402 FAQ – Security](https://docs.cdp.coinbase.com/x402/support/faq#security)
+- [mcp-pulse](https://github.com/foredstudio/mcp-pulse) - Open-source Rust MCP security and observability proxy with tool-call auditing, schema inspection, and policy guardrails for autonomous agents.
 - [Compliance-Aware Agentic Payments on Stablecoin Rails](https://arxiv.org/abs/2605.00071) - Research paper on policy and compliance guardrails for x402-style stablecoin payment authorization.
 
 ### Benchmarks & Analysis
