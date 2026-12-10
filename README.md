@@ -89,6 +89,9 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 
 
 - [agentpay-mcp](https://github.com/up2itnow0822/agentpay-mcp) ([npm](https://www.npmjs.com/package/agentpay-mcp)) - Non-custodial x402 MCP payment server for AI agents. Local signing — no custodial infrastructure. x402 V2 session payments, Base USDC, CCTP cross-chain.
+
+- [RAEN MCP Gateway](https://raen-mcp-gateway.fly.dev) - Hosted x402 v2 MCP server on Base USDC: five paid tools (consumer-law citations, contract risk analysis, dispute letters, ticker consensus, image generation) from $0.001/call; free tools/list discovery, first call free via charge-and-rebate. ([MCP endpoint](https://raen-mcp-gateway.fly.dev/mcp)) ([x402 manifest](https://raen-mcp-gateway.fly.dev/.well-known/x402.json))
+
 ### Standards and EIPs
 - [HTTP 402 Payment Required (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/402): browser-facing reference for the status code x402 standardizes around.
 - [HTTP 402 Payment Required (IANA Registry)](https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml): canonical HTTP status-code registry entry for 402.
