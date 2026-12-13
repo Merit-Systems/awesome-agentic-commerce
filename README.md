@@ -28,6 +28,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Cloudflare Announcement of the x402 Foundation](https://blog.cloudflare.com/x402/)
 
 ### Ecosystem
+- [Holosol](https://holosol.xyz/) - Multi-chain x402 v2 pay-per-call JSON-RPC, WebSockets, and Yellowstone gRPC gateway for Solana and 13 EVM chains (uncapped auto-chunked `getMultipleAccounts` & `eth_getLogs`, zero API keys, real-time dynamic pricing). Live on [x402scan](https://www.x402scan.com/server/ae55301d-d896-4e4d-a738-12a731d73def), [OpenAPI](https://holosol.xyz/openapi.json), [MCP](https://holosol.xyz/.well-known/mcp.json), and [llms.txt](https://holosol.xyz/llms.txt).
 - [x402Scan](https://x402scan.com/) - Analytics and overview of the x402 ecosystem.
 - [AgentZone](https://agentzone.fun/) - Unified explorer for trustless AI agents, combining ERC-8004 identity, x402 payment history, reputation signals, and live service status across Base and Arbitrum.
 - [AgentStatus](https://github.com/EvanRMora/agentstatus) - Heartbeat and cron monitoring API for AI agents with x402 micropayments, MCP tools, and multi-channel alerts.
