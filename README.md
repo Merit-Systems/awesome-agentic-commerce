@@ -151,6 +151,8 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [x402 FAQ – Security](https://docs.cdp.coinbase.com/x402/support/faq#security)
 - [Compliance-Aware Agentic Payments on Stablecoin Rails](https://arxiv.org/abs/2605.00071) - Research paper on policy and compliance guardrails for x402-style stablecoin payment authorization.
 
+- [Verify Live State](https://github.com/creatordeskai-prog/verify-live-state) - Check public HTTPS endpoints against explicit requirements, then verify owner-scoped Ed25519 receipts. Supports Base USDC x402 quotes when the free allowance is exhausted.
+
 ### Benchmarks & Analysis
 - [Dev.to – x402 vs Traditional Payments (Micropayments)](https://dev.to/pathak_prakarsh/x402-finally-payments-built-for-the-internet-not-bolted-onto-it-1058)
 
