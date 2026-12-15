@@ -49,6 +49,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [thirdweb Facilitator & Supported Networks](https://portal.thirdweb.com/payments/x402/facilitator)
 - [Corbits Faremeter Facilitators & Supported Networks](https://docs.corbits.dev/about-corbits/networks)
 - [OpenZeppelin Relayer x402 Facilitator](https://docs.openzeppelin.com/relayer/guides/stellar-x402-facilitator-guide) - Stellar x402 facilitator plugin for payment verification and settlement via OpenZeppelin Relayer.
+- [BaseGuard](https://baseguard.xyz) - Pay-per-call token-risk and security APIs (59 endpoints) plus 42 remote MCP tools for AI agents, settled in USDC on Base via x402, with signed reports and no custody or trade execution. ([MCP](https://baseguard.xyz/mcp)) ([GitHub](https://github.com/m-yusufuysal/x402))
 
 
 ### Open Source & SDKs
