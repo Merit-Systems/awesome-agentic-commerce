@@ -153,6 +153,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 
 ### Benchmarks & Analysis
 - [Dev.to – x402 vs Traditional Payments (Micropayments)](https://dev.to/pathak_prakarsh/x402-finally-payments-built-for-the-internet-not-bolted-onto-it-1058)
+- [CipherHouse x402 Payer Classifier](https://x402.ratingplay.cc/) - Classifies Base x402 payer addresses as script, agent, human or operator test from on-chain patterns, with a public seller ranking. Open-source code: [x402-traffic-classifier](https://github.com/cipherhouse-hq/x402-traffic-classifier).
 
 ### Videos
 - [x402: Building Tools for AI agents, Demos, and Use-Cases](https://www.youtube.com/watch?v=Nodgp7fiPQc&t=197s)
