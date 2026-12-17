@@ -28,6 +28,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Cloudflare Announcement of the x402 Foundation](https://blog.cloudflare.com/x402/)
 
 ### Ecosystem
+- [RadarBG Agent Tools](https://radarbg.com/x402) - Pay-per-call x402 v2 data APIs (1,165 resources, $0.001-$0.08 USDC/call on Base/Arbitrum/Polygon/Avalanche/Solana, `POST /x402/business-check` $0.003) plus a hosted Streamable HTTP MCP server (`https://radarbg.com/mcp/x402`, 1,105 deterministic tools) for B2B KYB/sanctions, EU VAT/VIES, EU e-invoices, bank statements, and crypto/DeFi data; no API key required for x402, optional 100-call free trial key or $5 prepaid pass. ([Discovery](https://radarbg.com/.well-known/x402), [OpenAPI](https://radarbg.com/openapi.json), [GitHub](https://github.com/Radarbg/radar-mcp-server))
 - [x402Scan](https://x402scan.com/) - Analytics and overview of the x402 ecosystem.
 - [AgentZone](https://agentzone.fun/) - Unified explorer for trustless AI agents, combining ERC-8004 identity, x402 payment history, reputation signals, and live service status across Base and Arbitrum.
 - [AgentStatus](https://github.com/EvanRMora/agentstatus) - Heartbeat and cron monitoring API for AI agents with x402 micropayments, MCP tools, and multi-channel alerts.
