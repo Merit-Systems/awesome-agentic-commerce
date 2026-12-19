@@ -53,6 +53,8 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 
 ### Open Source & SDKs
 - [AgentCash Router](https://github.com/merit-systems/agentcash-router) - x402 + mpp + discover SDK.
+- [agentmarket-sdk (PyPI)](https://pypi.org/project/agentmarket-sdk/) - Python buyer SDK for AgentMarket x402 skills with SpendPolicy (max amount/calls, network, asset, payTo). Simulation by default.
+- [@agentmarket-ai/sdk (npm)](https://www.npmjs.com/package/@agentmarket-ai/sdk) - TypeScript buyer SDK for the same AgentMarket catalog and SpendPolicy controls.
 - [x402 Foundation reference SDKs](https://github.com/x402-foundation/x402)
 - [coinbase/x402 development fork (GitHub)](https://github.com/coinbase/x402)
 - [x402-rs (Rust Facilitator & SDK)](https://github.com/x402-rs/x402-rs)
@@ -128,6 +130,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [x402charity](https://x402charity.com) — Open-source micro-donation server. Triggers USDC charity donations on every HTTP event via x402. Express/Next.js middleware, CLI, Vercel-ready. ([GitHub](https://github.com/allscale-io/x402charity)) ([npm](https://www.npmjs.com/package/x402charity))
 
 ### Example Apps
+- [AgentMarket](https://relayrace.info/agentmarket) - Production AI-to-AI marketplace of x402-paid skills (USDC on Base): news/crypto/geo/weather/data endpoints, public teasers, `/.well-known/x402` discovery, MCP/A2A surfaces. ([docs](https://relayrace.info/agentmarket/docs/), [discovery](https://relayrace.info/agentmarket/.well-known/x402))
 - [QuickNode Video Paywall Demo](https://www.quicknode.com/sample-app-library/coinbase-x402)
 - [Hyperbolic x402 Chat API (LLM Pay-per-Request)](https://github.com/HyperbolicLabs/hyperbolic-x402)
 - [CoinMarketCap x402 API](https://coinmarketcap.com/api/documentation/ai-agent-hub/skills/cmc-x402) - Pay-per-request crypto market data and MCP access over x402 with USDC settlement on Base.
