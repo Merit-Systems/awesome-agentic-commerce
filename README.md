@@ -46,6 +46,9 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Hedera and the x402 Payment Standard](https://hedera.com/blog/hedera-and-the-x402-payment-standard/) - Hedera ecosystem overview of x402-style programmable payments for applications and AI agents.
 - [CardZero](https://cardzero.ai) - Smart-contract wallet (ERC-4337) for AI agents on Base mainnet, USDC. Buyer-side x402 support via `POST /v1/x402/pay`. Owner-controlled spending rules (per-tx limit, daily cap, whitelist, freeze) enforced on-chain. Also runs first known production deployment of ERC-8004 + ERC-8183.
 
+- [Holosol x402 SuperRPC and Arrow Inference](https://holosol.xyz) - Pay-per-call Solana and EVM JSON-RPC across 14 chains plus Yellowstone gRPC, bridge quotes, LP arena allocation and Arrow specialist inference (181 models, OpenAI-compatible chat with a payer ceiling) over x402 v2 with USDC on Base, Solana and more from $0.0001 per call. ([Discovery](https://holosol.xyz/.well-known/x402.json) | [OpenAPI](https://holosol.xyz/openapi.json) | [llms.txt](https://holosol.xyz/llms.txt))
+- [aichat.fyi x402 Inference Gateway](https://aichat.fyi) - Pay-per-call OpenAI-compatible chat completions, Anthropic-compatible messages and OpenRouter-compatible inference across 181 model lanes at $0.0001 USDC per call, gasless on Base or Solana with no account or API key. ([Discovery](https://aichat.fyi/.well-known/x402.json) | [OpenAPI](https://aichat.fyi/openapi.json))
+
 ### Facilitators & Networks
 - [Coinbase Hosted Facilitator (Base)](https://docs.cdp.coinbase.com/x402#offload-your-infra)
 - [Supported Networks](https://docs.cdp.coinbase.com/get-started/supported-networks#x402)
