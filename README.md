@@ -40,6 +40,8 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Hedera and the x402 Payment Standard](https://hedera.com/blog/hedera-and-the-x402-payment-standard/) - Hedera ecosystem overview of x402-style programmable payments for applications and AI agents.
 - [CardZero](https://cardzero.ai) - Smart-contract wallet (ERC-4337) for AI agents on Base mainnet, USDC. Buyer-side x402 support via `POST /v1/x402/pay`. Owner-controlled spending rules (per-tx limit, daily cap, whitelist, freeze) enforced on-chain. Also runs first known production deployment of ERC-8004 + ERC-8183.
 
+- [APEX Faucet](https://apexfaucet.xyz) - 950+ pay-per-call x402 v2 APIs for AI agents across 8 chains (Base USDC primary; Solana + Arc settle; BNB/Polygon/Arbitrum/Robinhood/X1 discovery): token honeypot/rug verdicts with real 1-block buy+sell simulation and shareable verdict cards, crypto/gas/bridge data, whale/funding/launch signals, web search/extraction/screenshots, domain/contract/prompt-injection security audits, and dev/AI utilities — $0.001–$0.10/call, no API key, plus a 542-tool Streamable HTTP MCP server and a free $0.025 sandbox trial. ([Discovery](https://apexfaucet.xyz/.well-known/x402)) ([OpenAPI](https://apexfaucet.xyz/openapi.json)) ([llms.txt](https://apexfaucet.xyz/llms.txt))
+
 ### Facilitators & Networks
 - [Coinbase Hosted Facilitator (Base)](https://docs.cdp.coinbase.com/x402#offload-your-infra)
 - [Supported Networks](https://docs.cdp.coinbase.com/get-started/supported-networks#x402)
